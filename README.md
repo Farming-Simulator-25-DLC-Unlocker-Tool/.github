@@ -2,8 +2,6 @@
 
 A lightweight utility for **Farming Simulator 25** designed to make DLC management easier.
 
-The application brings game detection, DLC verification, installation checks, metadata management, and troubleshooting tools together in one place. It helps you locate your Farming Simulator 25 installation, identify available DLC packages, check their installation status, and manage the associated game data.
-
 Whether you're checking missing content, refreshing DLC information, or troubleshooting an installation, everything is accessible from one simple interface.
 
 ---
